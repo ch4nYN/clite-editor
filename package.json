@@ -1,15 +1,17 @@
 {
-  "name": "code-oss-dev",
+  "name": "clite-editor",
   "version": "1.110.0",
   "distro": "11e5d56acfb25db3d8e0088b0150ce2488eddb53",
   "author": {
-    "name": "Microsoft Corporation"
+    "name": "Chan Yoon"
   },
   "license": "MIT",
   "main": "./out/main.js",
   "type": "module",
   "private": true,
   "scripts": {
+	"benchmark": "bash ./scripts/benchmark.sh",
+    "benchmark:log": "python3 ./scripts/benchmark_log.py",
     "test": "echo Please run any of the test scripts from the scripts folder.",
     "test-browser": "npx playwright install && node test/unit/browser/index.js",
     "test-browser-no-install": "node test/unit/browser/index.js",
