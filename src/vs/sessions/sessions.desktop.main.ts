@@ -124,9 +124,6 @@ import '../workbench/contrib/debug/electron-browser/extensionHostDebugService.js
 // Extensions Management
 import '../workbench/contrib/extensions/electron-browser/extensions.contribution.js';
 
-// Issues
-import '../workbench/contrib/issue/electron-browser/issue.contribution.js';
-
 // Process Explorer
 import '../workbench/contrib/processExplorer/electron-browser/processExplorer.contribution.js';
 

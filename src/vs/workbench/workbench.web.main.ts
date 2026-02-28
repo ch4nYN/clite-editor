@@ -162,9 +162,6 @@ import './contrib/tasks/browser/taskService.js';
 // Tags
 import './contrib/tags/browser/workspaceTagsService.js';
 
-// Issues
-import './contrib/issue/browser/issue.contribution.js';
-
 // Splash
 import './contrib/splash/browser/splash.contribution.js';
 

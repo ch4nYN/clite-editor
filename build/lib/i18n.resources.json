@@ -111,10 +111,6 @@
 			"project": "vscode-workbench"
 		},
 		{
-			"name": "vs/workbench/contrib/issue",
-			"project": "vscode-workbench"
-		},
-		{
 			"name": "vs/workbench/contrib/inlayHints",
 			"project": "vscode-workbench"
 		},
@@ -220,10 +216,6 @@
 		},
 		{
 			"name": "vs/workbench/contrib/speech",
-			"project": "vscode-workbench"
-		},
-		{
-			"name": "vs/workbench/contrib/surveys",
 			"project": "vscode-workbench"
 		},
 		{

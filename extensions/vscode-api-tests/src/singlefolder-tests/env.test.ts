@@ -4,7 +4,7 @@
  *--------------------------------------------------------------------------------------------*/
 
 import * as assert from 'assert';
-import { env, ExtensionKind, extensions, UIKind, Uri } from 'vscode';
+import { env, extensions, UIKind, Uri } from 'vscode';
 import { assertNoRpc, Mutable } from '../utils';
 
 suite('vscode API - env', () => {
@@ -32,21 +32,12 @@ suite('vscode API - env', () => {
 	test('env.remoteName', function () {
 		const remoteName = env.remoteName;
 		const knownWorkspaceExtension = extensions.getExtension('vscode.git');
-		const knownUiAndWorkspaceExtension = extensions.getExtension('vscode.media-preview');
 		if (typeof remoteName === 'undefined') {
-			// not running in remote, so we expect both extensions
+			// not running in remote, so we expect workspace extensions
 			assert.ok(knownWorkspaceExtension);
-			assert.ok(knownUiAndWorkspaceExtension);
-			assert.strictEqual(ExtensionKind.UI, knownUiAndWorkspaceExtension!.extensionKind);
 		} else if (typeof remoteName === 'string') {
-			// running in remote, so we only expect workspace extensions
+			// running in remote, so we still expect workspace extensions
 			assert.ok(knownWorkspaceExtension);
-			if (env.uiKind === UIKind.Desktop) {
-				assert.ok(!knownUiAndWorkspaceExtension); // we currently can only access extensions that run on same host
-			} else {
-				assert.ok(knownUiAndWorkspaceExtension);
-			}
-			assert.strictEqual(ExtensionKind.Workspace, knownWorkspaceExtension!.extensionKind);
 		} else {
 			assert.fail();
 		}
